@@ -1078,6 +1078,12 @@ footer {
   .project-detail-panel { padding: 28px 20px; }
   .work-scope { grid-template-columns: 1fr; }
 }
+
+/* galleries that show posters whole */
+.detail-gallery.tall .detail-gallery-item { aspect-ratio: 4/5; }
+.detail-gallery > .detail-gallery-item:last-child:nth-child(odd) { grid-column: 1 / -1; aspect-ratio: 16/9; }
+.detail-gallery-whole { display: grid; gap: 8px; align-items: start; }
+.detail-gallery-whole img { width: 100%; height: auto; display: block; cursor: zoom-in; }
 </style>
 </head>
 <body>
@@ -1106,15 +1112,15 @@ footer {
     <div class="hero-meta">
       <div class="hero-meta-row">
         <span class="meta-label">BASE</span>
-        <span class="meta-val">512 Ash Street, New Westminster</span>
+        <span class="meta-val">New Westminster, BC</span>
       </div>
       <div class="hero-meta-row">
         <span class="meta-label">EDU</span>
         <span class="meta-val">Sungkyunkwan Univ. Surface Design</span>
       </div>
       <div class="hero-meta-row">
-        <span class="meta-label">NOW</span>
-        <span class="meta-val">Brand Designer @ Sumsei</span>
+        <span class="meta-label">EXP</span>
+        <span class="meta-val">Sumsei (brand) · Cafe onion (graphic &amp; VMD)</span>
       </div>
       <div class="hero-meta-row">
         <span class="meta-label">EMAIL</span>
@@ -1151,58 +1157,117 @@ footer {
 <section id="projects">
   <div class="section-header reveal">
     <span class="section-title">SELECTED WORK</span>
-    <span class="section-count">04 PROJECTS</span>
+    <span class="section-count">08 PROJECTS</span>
   </div>
 
   <div class="projects-grid">
 
     <!-- Project 1 -->
-    <div class="project-card reveal" onclick="openDetail('p1')">
+    <div class="project-card reveal" onclick="openDetail('p4')">
       <div class="project-thumb">
-        <div class="project-thumb-inner thumb-1">
-          <img src="DSC01270.png" alt="How to See the Invisible" style="width:100%;height:100%;object-fit:cover;">
+        <div class="project-thumb-inner">
+          <img src="img/onion_open.jpg" alt="onion Gwangjang Market opening poster" style="width:100%;height:100%;object-fit:cover;object-position:center;">
         </div>
       </div>
       <div class="project-info">
         <div class="project-num">01</div>
-        <h2 class="project-title">How to See the Invisible</h2>
+        <h2 class="project-title">New Store Graphics — onion Gwangjang</h2>
         <div class="project-tags">
-          <span class="tag">EXHIBITION</span>
-          <span class="tag">BRANDING</span>
-          <span class="tag">VISUAL IDENTITY</span>
+          <span class="tag">F&amp;B</span>
+          <span class="tag">GRAPHIC</span>
+          <span class="tag">VMD</span>
+          <span class="tag">SPACE</span>
         </div>
-        <p class="project-desc">Private exhibition for the launch of Sumsei Silver Lining Warmer. Designed a brand experience targeting a niche, high-value audience.</p>
+        <p class="project-desc">Graphic work capturing the heritage of a historic market alongside the essence of the onion brand identity.</p>
       </div>
     </div>
 
     <!-- Project 2 -->
-    <div class="project-card reveal" onclick="openDetail('p2')" style="transition-delay:0.08s">
+    <div class="project-card reveal" onclick="openDetail('p5')" style="transition-delay:0.08s">
       <div class="project-thumb">
-        <div class="project-thumb-inner thumb-2">
-          <img src="pebbletab_turtle_thumbnail.png" alt="Pebble Tab Brand Film" style="width:100%;height:100%;object-fit:cover;">
+        <div class="project-thumb-inner">
+          <img src="img/onion_pizza2.jpg" alt="Crazy Pizza Pie menu poster" style="width:100%;height:100%;object-fit:cover;object-position:center 78%;">
         </div>
       </div>
       <div class="project-info">
         <div class="project-num">02</div>
-        <h2 class="project-title">Pebble Tab Brand Film</h2>
+        <h2 class="project-title">Menu Launch Posters — onion</h2>
         <div class="project-tags">
-          <span class="tag">FILM</span>
-          <span class="tag">ART DIRECTION</span>
-          <span class="tag">STYLING</span>
+          <span class="tag">F&amp;B</span>
+          <span class="tag">MENU</span>
+          <span class="tag">POSTER</span>
         </div>
-        <p class="project-desc">A brand launch film with wit and warmth, achieved on a tight budget. Small animals, tight framing, storytelling through styling.</p>
+        <p class="project-desc">Posters for two menu items at the café: Crazy Pizza Pie and the Handmade Hazelnut Latte.</p>
       </div>
     </div>
 
     <!-- Project 3 -->
-    <div class="project-card reveal" onclick="openDetail('p3')" style="transition-delay:0.12s">
+    <div class="project-card reveal" onclick="openDetail('p6')" style="transition-delay:0.04s">
       <div class="project-thumb">
-        <div class="project-thumb-inner thumb-3">
-          <img src="8W3A3304.jpg" alt="Special Package for Partners" style="width:100%;height:100%;object-fit:cover;">
+        <div class="project-thumb-inner">
+          <img src="img/onion_pairing_spread.jpg" alt="Gwangjang Pairing Guide spread" style="width:100%;height:100%;object-fit:cover;object-position:center;">
         </div>
       </div>
       <div class="project-info">
         <div class="project-num">03</div>
+        <h2 class="project-title">Gwangjang Pairing Guide</h2>
+        <div class="project-tags">
+          <span class="tag">F&amp;B</span>
+          <span class="tag">EDITORIAL</span>
+          <span class="tag">PRINT</span>
+        </div>
+        <p class="project-desc">A bilingual printed guide that matches market street food with onion coffee, gate by gate.</p>
+      </div>
+    </div>
+
+    <!-- Project 4 -->
+    <div class="project-card reveal" onclick="openDetail('p7')" style="transition-delay:0.08s">
+      <div class="project-thumb">
+        <div class="project-thumb-inner">
+          <img src="img/sustainable_field_1.jpg" alt="Sustainable Black Project banners at the onion entrance" style="width:100%;height:100%;object-fit:cover;object-position:center;">
+        </div>
+      </div>
+      <div class="project-info">
+        <div class="project-num">04</div>
+        <h2 class="project-title">Sustainable Black Project</h2>
+        <div class="project-tags">
+          <span class="tag">F&amp;B</span>
+          <span class="tag">CAMPAIGN</span>
+          <span class="tag">IN-STORE</span>
+        </div>
+        <p class="project-desc">A coffee bean campaign carried from poster and newsprint to banners and shelf displays in the café.</p>
+      </div>
+    </div>
+
+    <!-- Project 5 -->
+    <div class="project-card reveal" onclick="openDetail('p8')" style="transition-delay:0.04s">
+      <div class="project-thumb">
+        <div class="project-thumb-inner">
+          <img src="img/ai_holiday_wide.jpg" alt="AI-generated holiday product scene" style="width:100%;height:100%;object-fit:cover;object-position:center;">
+        </div>
+      </div>
+      <div class="project-info">
+        <div class="project-num">05</div>
+        <h2 class="project-title">AI Content — Video &amp; Image</h2>
+        <div class="project-tags">
+          <span class="tag">GENERATIVE AI</span>
+          <span class="tag">VIDEO</span>
+          <span class="tag">IMAGE</span>
+          <span class="tag">MARKETING CONTENT</span>
+        </div>
+        <p class="project-desc">Selling-point videos and seasonal product images for Sumsei, made with generative AI.</p>
+      </div>
+    </div>
+
+    <!-- Project 6 -->
+    <div class="project-card reveal" onclick="openDetail('p3')" style="transition-delay:0.08s">
+      <div class="project-thumb">
+        <div class="project-thumb-inner">
+          <img src="img/8W3A3304.jpg" alt="Special Package for Partners" style="width:100%;height:100%;object-fit:cover;object-position:center;">
+        </div>
+      </div>
+      <div class="project-info">
+        <div class="project-num">06</div>
         <h2 class="project-title">Special Package for Partners</h2>
         <div class="project-tags">
           <span class="tag">PACKAGING</span>
@@ -1213,22 +1278,41 @@ footer {
       </div>
     </div>
 
-    <!-- Project 4 -->
-    <div class="project-card reveal" onclick="openDetail('p4')" style="transition-delay:0.16s">
+    <!-- Project 7 -->
+    <div class="project-card reveal" onclick="openDetail('p1')" style="transition-delay:0.04s">
       <div class="project-thumb">
-        <div class="project-thumb-inner thumb-4">
-          <img src="onion_open.png" alt="onion Gwangjang Market" style="width:100%;height:100%;object-fit:cover;">
+        <div class="project-thumb-inner">
+          <img src="img/DSC01270.jpg" alt="How to See the Invisible" style="width:100%;height:100%;object-fit:cover;object-position:center;">
         </div>
       </div>
       <div class="project-info">
-        <div class="project-num">04</div>
-        <h2 class="project-title">New Store Graphics — onion Gwangjang</h2>
+        <div class="project-num">07</div>
+        <h2 class="project-title">How to See the Invisible</h2>
         <div class="project-tags">
-          <span class="tag">GRAPHIC</span>
-          <span class="tag">VMD</span>
-          <span class="tag">SPACE</span>
+          <span class="tag">EXHIBITION</span>
+          <span class="tag">BRANDING</span>
+          <span class="tag">VISUAL IDENTITY</span>
         </div>
-        <p class="project-desc">Graphic work capturing the heritage of a historic market alongside the essence of the onion brand identity.</p>
+        <p class="project-desc">Private exhibition for the launch of Sumsei Silver Lining Warmer. Designed a brand experience targeting a niche, high-value audience.</p>
+      </div>
+    </div>
+
+    <!-- Project 8 -->
+    <div class="project-card reveal" onclick="openDetail('p2')" style="transition-delay:0.08s">
+      <div class="project-thumb">
+        <div class="project-thumb-inner">
+          <img src="img/pebbletab_turtle_thumbnail.jpg" alt="Pebble Tab Brand Film" style="width:100%;height:100%;object-fit:cover;object-position:center;">
+        </div>
+      </div>
+      <div class="project-info">
+        <div class="project-num">08</div>
+        <h2 class="project-title">Pebble Tab Brand Film</h2>
+        <div class="project-tags">
+          <span class="tag">FILM</span>
+          <span class="tag">ART DIRECTION</span>
+          <span class="tag">STYLING</span>
+        </div>
+        <p class="project-desc">A brand launch film with wit and warmth, achieved on a tight budget. Small animals, tight framing, storytelling through styling.</p>
       </div>
     </div>
 
@@ -1251,7 +1335,7 @@ footer {
       <p class="about-body">I see beyond design, looking at the brand as a whole. I connect space, graphic, film, and packaging into a single coherent brand language. Working across disciplines, I listen carefully and find satisfaction in resolving tension between teams.</p>
       <div class="timeline">
         <div class="timeline-item">
-          <span class="timeline-year">2023—</span>
+          <span class="timeline-year">2023—26</span>
           <span class="timeline-desc">Brand Designer, Sumsei</span>
         </div>
         <div class="timeline-item">
@@ -1279,6 +1363,15 @@ footer {
           <span class="skill-chip">InDesign</span>
           <span class="skill-chip">XD</span>
           <span class="skill-chip">Premiere Pro</span>
+        </div>
+      </div>
+      <div class="skills-group">
+        <p class="skills-group-label">GENERATIVE AI</p>
+        <div class="skills-chips">
+          <span class="skill-chip primary">Gemini</span>
+          <span class="skill-chip primary">Google AI Studio</span>
+          <span class="skill-chip primary">Kling AI</span>
+          <span class="skill-chip">Adobe Firefly</span>
         </div>
       </div>
       <div class="skills-group">
@@ -1363,7 +1456,6 @@ footer {
     <div class="other-nav">
       <button class="other-nav-btn active" onclick="filterOther('all', this)">ALL</button>
       <button class="other-nav-btn" onclick="filterOther('sumsei', this)">Sumsei</button>
-      <button class="other-nav-btn" onclick="filterOther('onion', this)">onion</button>
       <button class="other-nav-btn" onclick="filterOther('etc', this)">ETC</button>
     </div>
   </div>
@@ -1379,9 +1471,9 @@ footer {
         <span class="contact-link-label">EMAIL</span>
         oh5739@gmail.com
       </a>
-      <a href="tel:010-2885-5739" class="contact-link">
+      <a href="tel:+17785585739" class="contact-link">
         <span class="contact-link-label">PHONE</span>
-        010-2885-5739
+        +1 778-558-5739
       </a>
       <a href="https://instagram.com/ppak_ppagi_shawty" target="_blank" class="contact-link">
         <span class="contact-link-label">INSTAGRAM</span>
@@ -1409,7 +1501,7 @@ footer {
 </div>
 
 <footer>
-  <span class="footer-copy">© 2025 OH EUNSEOK. All rights reserved.</span>
+  <span class="footer-copy">© 2026 OH EUNSEOK. All rights reserved.</span>
   <span class="footer-copy">Brand Experience Designer</span>
 </footer>
 
@@ -1417,16 +1509,16 @@ footer {
 <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 const projects = {
   p1: {
-    num: '01',
+    num: '07',
     vimeo: 'https://player.vimeo.com/video/1074200074?h=0b148a5f10&title=0&byline=0&portrait=0&badge=0&autopause=0&player_id=0&app_id=58479',
     gallery: [
-      { src: 'DSC01270.png', alt: 'Exhibition space — silhouette' },
-      { src: 'seeing06.webp', alt: 'Exhibition space, full view' },
-      { src: 'DSC01168.png', alt: 'Silver Lining Warmer & cloud' },
-      { src: 'DSC01173.png', alt: 'Exhibition detail' },
-      { src: 'DSC01176.png', alt: 'Cloud light object' },
-      { src: 'DSC01187.png', alt: 'Exhibition layout' },
-      { src: 'seeing07.webp', alt: 'Lounge space' },
+      { src: 'img/DSC01270.jpg', alt: 'Exhibition space — silhouette' },
+      { src: 'img/seeing06.jpg', alt: 'Exhibition space, full view' },
+      { src: 'img/DSC01168.jpg', alt: 'Silver Lining Warmer & cloud' },
+      { src: 'img/DSC01173.jpg', alt: 'Exhibition detail' },
+      { src: 'img/DSC01176.jpg', alt: 'Cloud light object' },
+      { src: 'img/DSC01187.jpg', alt: 'Exhibition layout' },
+      { src: 'img/seeing07.jpg', alt: 'Lounge space' },
     ],
     en: {
       title: 'How to See the Invisible',
@@ -1441,7 +1533,7 @@ const projects = {
     thumbClass: 'thumb-1',
   },
   p2: {
-    num: '02',
+    num: '08',
     videos: [
       { src: 'https://player.vimeo.com/video/1074624376?h=06ec947f25&badge=0&autopause=0&player_id=0&app_id=58479', title: 'Turtle' },
       { src: 'https://player.vimeo.com/video/1074624100?h=491f6ccfa9&badge=0&autopause=0&player_id=0&app_id=58479', title: 'Bird' },
@@ -1460,13 +1552,13 @@ const projects = {
     thumbClass: 'thumb-2',
   },
   p3: {
-    num: '03',
+    num: '06',
     vimeo: 'https://player.vimeo.com/video/1074659973?h=7795d5bf1a&badge=0&autopause=0&player_id=0&app_id=58479',
     gallery: [
-      { src: '8W3A3304.jpg', alt: 'Terrarium package — front' },
-      { src: '8W3A3294.jpg', alt: 'Box opened — Pebble Tab & moss' },
-      { src: '8W3A3285.jpg', alt: 'Terrarium close-up' },
-      { src: '8W3A3271.jpg', alt: 'Wooden box on grass' },
+      { src: 'img/8W3A3304.jpg', alt: 'Terrarium package — front' },
+      { src: 'img/8W3A3294.jpg', alt: 'Box opened — Pebble Tab & moss' },
+      { src: 'img/8W3A3285.jpg', alt: 'Terrarium close-up' },
+      { src: 'img/8W3A3271.jpg', alt: 'Wooden box on grass' },
     ],
     en: {
       title: 'Special Package for Partners',
@@ -1481,24 +1573,19 @@ const projects = {
     thumbClass: 'thumb-3',
   },
   p4: {
-    num: '04',
+    num: '01',
+    tall: true,
     videos: [
       { src:'https://player.vimeo.com/video/1078213255?h=32d1e366be&badge=0&autopause=0&player_id=0&app_id=58479', pad:'56.39%', title:'Gwangjang Graphic 1' },
       { src:'https://player.vimeo.com/video/1075584367?h=92df4eb55c&badge=0&autopause=0&player_id=0&app_id=58479', pad:'121.9%', title:'Gwangjang Graphic 2' },
     ],
     gallery: [
-      { src: 'onion_open.png',          alt: 'ONION 4th Store — Gwangjang opening poster' },
-      { src: 'onion_p1.jpg',            alt: 'Guest Barista poster 1' },
-      { src: 'onion_p2.jpg',            alt: 'Guest Barista poster 2' },
-      { src: 'onion_p3.jpg',            alt: 'Guest Barista poster 3' },
-      { src: 'onion_poster_street.png', alt: 'Street poster installation' },
-      { src: 'onion_process.png',       alt: 'Process — cups, stickers, graffiti' },
-      { src: 'onion_pairing_cover.png', alt: 'Gwangjang Pairing Guide cover' },
-      { src: 'onion_pairing_spread.png',alt: 'Gwangjang Pairing Guide spread' },
-      { src: 'onion_pizza1.png',        alt: 'Crazy Pizza Pie menu graphic 1' },
-      { src: 'onion_pizza2.png',        alt: 'Crazy Pizza Pie menu graphic 2' },
-      { src: 'onion_hazelnut1.png',     alt: 'Handmade Hazelnut Latte 1' },
-      { src: 'onion_hazelnut2.png',     alt: 'Handmade Hazelnut Latte 2' },
+      { src: 'img/onion_process.jpg', alt: 'Cups, stickers and graffiti at the store' },
+      { src: 'img/onion_open.jpg', alt: 'ONION 4th Store — Gwangjang opening poster' },
+      { src: 'img/onion_p3.jpg', alt: 'Guest Barista poster 3' },
+      { src: 'img/onion_p1.jpg', alt: 'Guest Barista poster 1' },
+      { src: 'img/onion_p2.jpg', alt: 'Guest Barista poster 2' },
+      { src: 'img/onion_poster_street.jpg', alt: 'Street poster installation' },
     ],
     en: {
       title: 'New Store Graphics — onion Gwangjang Market',
@@ -1511,6 +1598,97 @@ const projects = {
       solution: 'Food & coffee pairing + the lively scene of market life + diverse people — built a cohesive graphic system spanning print, digital, and spatial applications.',
     },
     thumbClass: 'thumb-4',
+  },
+  p5: {
+    num: '02',
+    whole: 2,
+    gallery: [
+      { src: 'img/onion_pizza2.jpg',    alt: 'Crazy Pizza Pie poster, party size' },
+      { src: 'img/onion_pizza1.jpg',    alt: 'Crazy Pizza Pie poster, single piece' },
+      { src: 'img/onion_hazelnut1.jpg', alt: 'Handmade Hazelnut Latte poster, pour' },
+      { src: 'img/onion_hazelnut2.jpg', alt: 'Handmade Hazelnut Latte poster, hammer' },
+    ],
+    en: {
+      title: 'Menu Launch Posters — onion',
+      subtitle: 'Crazy Pizza Pie and Handmade Hazelnut Latte',
+      roles: ['Menu Graphic', 'Poster Design', 'Print Production'],
+      team: 'onion Art Creative Team',
+      problem: 'Each item had one thing to get across at a glance: a pie that looks like pizza, and a latte whose hazelnut syrup is made by hand.',
+      needs: 'Posters that work from across the room, with the name and price readable at once and the story there for anyone who steps closer.',
+      solution: 'One oversized food image per poster and heavy condensed type. The pie sits on a plain ground so the glaze does the work; the latte shows the hazelnuts being cracked and poured.',
+    },
+    thumbClass: 'thumb-4',
+  },
+  p6: {
+    num: '03',
+    whole: 1,
+    gallery: [
+      { src: 'img/onion_pairing_spread.jpg', alt: 'Gwangjang Pairing Guide spread' },
+      { src: 'img/onion_pairing_cover.jpg',  alt: 'Gwangjang Pairing Guide cover' },
+    ],
+    en: {
+      title: 'Gwangjang Pairing Guide',
+      subtitle: 'Printed food and coffee guide for onion Gwangjang Market',
+      roles: ['Editorial Design', 'Collage Graphic', 'Print Production'],
+      team: 'onion Art Creative Team',
+      problem: 'Visitors come to Gwangjang Market for the food stalls, so the café needed a reason to be part of that same visit.',
+      needs: 'Something useful to both Korean and international visitors that treats the market vendors as partners rather than competition.',
+      solution: 'A Korean and English guide laid out by market gate: ramen with an iced latte, kalguksu with espresso, tteokbokki and bindaetteok with an iced americano. Torn photos, tape and handwriting carry the feel of the market.',
+    },
+    thumbClass: 'thumb-4',
+  },
+  p7: {
+    num: '04',
+    gallery: [
+      { src: 'img/sustainable_field_1.jpg',   alt: 'Entrance banners' },
+      { src: 'img/sustainable_graphic_4.jpg', alt: 'Campaign poster' },
+      { src: 'img/sustainable_graphic_3.jpg', alt: 'Campaign poster, green beans' },
+      { src: 'img/sustainable_graphic_1.jpg', alt: 'Newsprint, front' },
+      { src: 'img/sustainable_graphic_2.jpg', alt: 'Newsprint, back' },
+      { src: 'img/sustainable_field_5.jpg',   alt: 'Coffee bean shelf display' },
+      { src: 'img/sustainable_field_6.jpg',   alt: 'In-store sign and bean sacks' },
+      { src: 'img/sustainable_field_4.jpg',   alt: 'Information panel' },
+      { src: 'img/sustainable_field_7.jpg',   alt: 'Poster and sack installation' },
+      { src: 'img/sustainable_field_2.jpg',   alt: 'Banner installation' },
+    ],
+    en: {
+      title: 'Sustainable Black Project',
+      subtitle: 'Coffee bean campaign for onion',
+      roles: ['Campaign Graphic', 'Print', 'In-store Display', 'Installation'],
+      team: 'onion Art Creative Team',
+      problem: 'Sustainability is hard to notice in a cup of coffee. The campaign had to make it visible while people were in the café.',
+      needs: 'One message that holds together across online graphics, printed matter and the space itself.',
+      solution: "Used onion's signature black as a vehicle to communicate co-existence with the environment, carried through posters, a newsprint sheet, entrance banners and the bean shelves.",
+    },
+    thumbClass: 'thumb-4',
+  },
+  p8: {
+    num: '05',
+    reels: [
+      { src: 'https://player.vimeo.com/video/1257469582?autopause=0&player_id=0&app_id=58479', pad: '177.78%', title: 'Wet footprints' },
+      { src: 'https://player.vimeo.com/video/1257469587?autopause=0&player_id=0&app_id=58479', pad: '177.78%', title: 'Coming home' },
+      { src: 'https://player.vimeo.com/video/1257469594?autopause=0&player_id=0&app_id=58479', pad: '179.33%', title: 'Air 360, interior' },
+      { src: 'https://player.vimeo.com/video/1257469584?autopause=0&player_id=0&app_id=58479', pad: '133.82%', title: 'Pushing water off' },
+    ],
+    gallery: [
+      { src: 'img/ai_holiday_wide.jpg',   alt: 'Holiday scene, wide' },
+      { src: 'img/ai_holiday_square.jpg', alt: 'Holiday scene, square' },
+      { src: 'img/ai_gift_bojagi.jpg',    alt: 'Gift scene with bojagi wrapping' },
+      { src: 'img/ai_still_ceramic.jpg',  alt: 'Still life with ceramic jar and cotton' },
+      { src: 'img/ai_scene_stone.jpg',    alt: 'Interior scene, stone floor' },
+      { src: 'img/ai_scene_window.jpg',   alt: 'Interior scene, garden window' },
+      { src: 'img/ai_scene_bath.jpg',     alt: 'Interior scene, bathroom' },
+    ],
+    en: {
+      title: 'AI Content — Video & Image',
+      subtitle: 'Product-page videos and seasonal images for Sumsei, made with Gemini, Google AI Studio and Kling AI',
+      roles: ['AI Video Generation', 'AI Image Generation', 'Art Direction', 'Marketing Content'],
+      team: 'Sumsei Branding Team',
+      problem: 'The product was unfamiliar to the market, so people had to see when and why they would use it. Showing each situation would normally mean another set, cast and shoot.',
+      needs: 'Short videos that each explain one selling point on the product page, plus product images for each season, with the product staying recognisable throughout.',
+      solution: 'Built each scene around one everyday moment, then tested which prompts and workflow visualised it best. The same process carries over to menu, seasonal and promotional content for restaurants.',
+    },
+    thumbClass: 'thumb-2',
   },
 };
 
@@ -1569,8 +1747,25 @@ function buildMediaBlock(d) {
     html += `<script src="https://player.vimeo.com/api/player.js"><\/script>`;
   }
 
+  // Vertical videos, two across
+  if (d.reels) {
+    html += `<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:start;margin-bottom:16px;">` +
+      d.reels.map(v => `<div>
+        <div style="position:relative;padding:${v.pad} 0 0 0;">
+          <iframe src="${v.src}" frameborder="0" loading="lazy"
+            allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            style="position:absolute;top:0;left:0;width:100%;height:100%;" title="${v.title}"></iframe>
+        </div>
+        <div style="font-family:var(--mono);font-size:10px;color:var(--ink2);letter-spacing:0.06em;text-align:center;margin-top:4px;">${v.title}</div>
+      </div>`).join('') + `</div>`;
+  }
+
   // Photo gallery
-  if (d.gallery && d.gallery.length > 0) {
+  if (d.whole) {
+    html += `<div class="detail-gallery-whole" style="grid-template-columns:repeat(${d.whole},1fr);">` +
+      d.gallery.map(g => `<img src="${g.src}" alt="${g.alt}" onclick="openLightbox('${g.src}')">`).join('') + `</div>`;
+  } else if (d.gallery && d.gallery.length > 0) {
     const [main, ...rest] = d.gallery;
     const useThreeCol = rest.length >= 7;
     html += `<div style="margin-top:2px;">`;
@@ -1578,7 +1773,7 @@ function buildMediaBlock(d) {
       <img src="${main.src}" alt="${main.alt}">
     </div>`;
     if (rest.length > 0) {
-      const gridClass = useThreeCol ? 'detail-gallery-3col' : 'detail-gallery';
+      const gridClass = useThreeCol ? 'detail-gallery-3col' : 'detail-gallery' + (d.tall ? ' tall' : '');
       html += `<div class="${gridClass}" style="margin-top:2px;">`;
       rest.forEach(img => {
         html += `<div class="detail-gallery-item" onclick="openLightbox('${img.src}')">
@@ -1603,7 +1798,7 @@ function openDetail(id) {
   const d = projects[id];
   
   document.getElementById('detail-content').innerHTML = `
-    <div class="detail-num">${d.num} / 04</div>
+    <div class="detail-num">${d.num} / 08</div>
     <h2 class="detail-title">${p.title}</h2>
     <p class="detail-subtitle">${p.subtitle}</p>
 
@@ -1673,21 +1868,26 @@ document.addEventListener('keydown', e => {
 
 // ── OTHER PROJECTS ──
 const otherProjects = [
+  { id:'op6', cat:'sumsei', year:'2024',
+    thumb: 'img/giftpackage_4.jpg',
+    gallery: ['img/giftpackage_4.jpg','img/giftpackage_9.jpg','img/giftpackage_3.jpg','img/giftpackage_2.jpg','img/giftpackage_5.jpg','img/giftpackage_6.jpg','img/giftpackage_7.jpg','img/giftpackage_8.jpg','img/giftpackage_1.jpg'],
+    en:{ title:'Silver Lining Warmer Gift Package', tag:'PACKAGING · SUMSEI', desc:"Seasonal gift packaging for the Silver Lining Warmer. Extended the product's emotional value into the unboxing experience through a thoughtfully designed package system." },
+  },
   { id:'op0', cat:'etc', year:'2022—',
-      thumb: 'IMG_7210.JPG',
+      thumb: 'img/IMG_7210.jpg',
     gallery: [
-      'IMG_7210.JPG','IMG_7211.JPG','IMG_7212.JPG',
-      'IMG_7213.JPG','IMG_7214.JPG','IMG_7215.JPG','IMG_7216.JPG',
-      'IMG_1274.jpg','IMG_1277.jpg','IMG_1284.jpg',
-      'IMG_1287.jpg','IMG_1288.jpg',
-      'IMG_2328.jpg','IMG_2329.jpg','IMG_2330.jpg',
-      'IMG_2442.jpg','IMG_2443.jpg','IMG_2444.jpg',
+      'img/IMG_7210.jpg','img/IMG_7211.jpg','img/IMG_7212.jpg',
+      'img/IMG_7213.jpg','img/IMG_7214.jpg','img/IMG_7215.jpg','img/IMG_7216.jpg',
+      'img/IMG_1274.jpg','img/IMG_1277.jpg','img/IMG_1284.jpg',
+      'img/IMG_1287.jpg','img/IMG_1288.jpg',
+      'img/IMG_2328.jpg','img/IMG_2329.jpg','img/IMG_2330.jpg',
+      'img/IMG_2442.jpg','img/IMG_2443.jpg','img/IMG_2444.jpg',
     ],
     videos: [],
     en:{ title:'Wood Working', tag:'WOODWORKING · PERSONAL', desc:'Wood carving and solid wood furniture making. A personal pursuit of creating physical objects with inherent value — not packaging or digital assets, but things that simply exist and function.' },
   },
   { id:'op1', cat:'sumsei', year:'2024',
-    thumb: 'airshower_commercial_3.jpg',
+    thumb: 'img/airshower_commercial_3.jpg',
     videos: [
       { src:'https://player.vimeo.com/video/1075903469?h=2a4aa207ee&badge=0&autopause=0&player_id=0&app_id=58479', pad:'54.73%', title:'Office Workers' },
       { src:'https://player.vimeo.com/video/1075903494?h=89a9c61ce5&badge=0&autopause=0&player_id=0&app_id=58479', pad:'54.73%', title:'Expecting Mothers' },
@@ -1695,44 +1895,34 @@ const otherProjects = [
       { src:'https://player.vimeo.com/video/1075903914?h=7c5729d67d&badge=0&autopause=0&player_id=0&app_id=58479', pad:'54.73%', title:'Men' },
       { src:'https://player.vimeo.com/video/1075903871?h=e7a0399fda&badge=0&autopause=0&player_id=0&app_id=58479', pad:'54.73%', title:'Children 2' },
     ],
-    gallery: ['airshower_commercial_3.jpg','airshower_commercial_4.jpg','airshower_commercial_5.jpg','airshower_commercial_6.jpg','airshower_commercial_7.jpg','airshower_commercial_8.jpg'],
-    en:{ title:'Airsour Digital Ad Campaign', tag:'FILM · SUMSEI', desc:'Three targeted films developed from customer reviews — for pregnant women, office workers, and parents. Led with real use environments rather than brand image.' },
+    gallery: ['img/airshower_commercial_3.jpg','img/airshower_commercial_4.jpg','img/airshower_commercial_6.jpg','img/airshower_commercial_7.jpg','img/airshower_commercial_8.jpg'],
+    en:{ title:'Air Shower Digital Ad Campaign', tag:'FILM · SUMSEI', desc:'Three targeted films developed from customer reviews — for pregnant women, office workers, and parents. Led with real use environments rather than brand image.' },
   },
   { id:'op2', cat:'sumsei', year:'2024',
-    thumb: 'divingpoint_thumbnail_1.jpg',
+    thumb: 'img/divingpoint_thumbnail_1.jpg',
     videos: [
       { src:'https://player.vimeo.com/video/1075593763?h=4574ab3890&badge=0&autopause=0&player_id=0&app_id=58479', pad:'56.25%', title:'Diving Point Teaser' },
     ],
-    gallery: ['divingpoint_thumbnail_1.jpg','divingpoint_graphicthumbnail_1.jpg','divingpoint_pam_1.png','divingpoint_pam_2.png','divingpoint_pam_3.png','divingpoint_pam_4.png','divingpoint_pam_5.png','divingpoint_pam_6.png','divingpoint_fieldimage_1.jpg','divingpoint_fieldimage_2.jpg','divingpoint_fieldimage_3.jpg','divingpoint_fieldimage_4.jpg','divingpoint_fieldimage_5.jpg','divingpoint_fieldimage_6.jpg'],
+    gallery: ['img/divingpoint_thumbnail_1.jpg','img/divingpoint_graphicthumbnail_1.jpg','img/divingpoint_pam_1.jpg','img/divingpoint_pam_2.jpg','img/divingpoint_pam_3.jpg','img/divingpoint_pam_4.jpg','img/divingpoint_pam_5.jpg','img/divingpoint_pam_6.jpg','img/divingpoint_fieldimage_1.jpg','img/divingpoint_fieldimage_2.jpg','img/divingpoint_fieldimage_3.jpg','img/divingpoint_fieldimage_4.jpg','img/divingpoint_fieldimage_5.jpg','img/divingpoint_fieldimage_6.jpg'],
     en:{ title:'Diving Point', tag:'BRANDING · SUMSEI', desc:"Developed the brand identity and launch content for Sumsei's new line Diving Point. Translated a sense of depth and exploration into visual language." },
   },
-  { id:'op3', cat:'onion', year:'2022',
-    thumb: 'sustainable_field_7.png',
-    gallery: ['sustainable_graphic_1.jpg','sustainable_graphic_2.jpg','sustainable_graphic_3.png','sustainable_graphic_4.png','sustainable_field_1.png','sustainable_field_2.png','sustainable_field_3.png','sustainable_field_4.png','sustainable_field_5.png','sustainable_field_6.png','sustainable_field_7.png'],
-    en:{ title:'Sustainable Black', tag:'CAMPAIGN · ONION', desc:"Used onion's signature black as a vehicle to communicate co-existence with the environment, produced across online and offline graphics." },
-  },
   { id:'op4', cat:'sumsei', year:'2024',
-    thumb: 'earthing_bag_3.jpg',
+    thumb: 'img/earthing_bag_3.jpg',
     videos: [
       { src:'https://player.vimeo.com/video/1075517404?h=c5b998d654&badge=0&autopause=0&player_id=0&app_id=58479', pad:'88.96%', title:'Earthing 1' },
       { src:'https://player.vimeo.com/video/1078247585?h=8775066780&badge=0&autopause=0&player_id=0&app_id=58479', pad:'56.25%', title:'Earthing 2' },
       { src:'https://player.vimeo.com/video/1075524744?h=9ccfe4d215&badge=0&autopause=0&player_id=0&app_id=58479', pad:'63.17%', title:'Earthing 3' },
     ],
-    gallery: ['earthing_graphic_1.jpg','earthing_graphic_2.jpg','earthing_bag_1.jpg','earthing_bag_2.jpg','earthing_bag_3.jpg'],
+    gallery: ['img/earthing_graphic_1.jpg','img/earthing_graphic_2.jpg','img/earthing_bag_1.jpg','img/earthing_bag_2.jpg','img/earthing_bag_3.jpg'],
     en:{ title:'Earthing Campaign', tag:'CAMPAIGN · SUMSEI', desc:"Connected barefoot walking culture with the brand's values. Produced film and print graphics centred on natural materials and sensory experience." },
   },
   { id:'op5', cat:'sumsei', year:'2023',
-    thumb: 'fusion_graphic_4.png',
+    thumb: 'img/fusion_graphic_4.jpg',
     videos: [
       { src:'https://player.vimeo.com/video/1075591496?h=50711cf798&badge=0&autopause=0&player_id=0&app_id=58479', pad:'56.21%', title:'Night of Convergence' },
     ],
-    gallery: ['fusion_graphic_4.png','fusion_package_1.png','fusion_package_2.png','fusion_package_3.png'],
+    gallery: ['img/fusion_graphic_4.jpg','img/fusion_package_1.jpg','img/fusion_package_2.jpg','img/fusion_package_3.jpg'],
     en:{ title:'Night of Convergence', tag:'EVENT · SUMSEI', desc:'An offline networking event with Sumsei and partner brands. Handled full event graphics from space planning to invitations and on-site materials.' },
-  },
-  { id:'op6', cat:'sumsei', year:'2024',
-    thumb: 'giftpackage_4.jpg',
-    gallery: ['giftpackage_4.jpg','giftpackage_9.jpg','giftpackage_3.jpg','giftpackage_2.jpg','giftpackage_5.jpg','giftpackage_6.jpg','giftpackage_7.jpg','giftpackage_8.jpg','giftpackage_1.jpg'],
-    en:{ title:'Silver Lining Warmer Gift Package', tag:'PACKAGING · SUMSEI', desc:"Seasonal gift packaging for the Silver Lining Warmer. Extended the product's emotional value into the unboxing experience through a thoughtfully designed package system." },
   },
 ];
 
